@@ -48,7 +48,7 @@
 
 <div class="container">
 
-  <iframe title="wx" width="800" height="486" src="https://app.powerbi.com/view?r=eyJrIjoiZDFiNjgyY2UtYWE3NC00YzQ2LTgzZmEtMzRhNWM4NzUyN2ExIiwidCI6IjI4ZDBmYTc1LWY5ZjktNDAyNC05MzM3LTQ4NWQ0NmU3NTI1NyIsImMiOjEwfQ%3D%3D" frameborder="0" allowFullScreen="true"></iframe>
+ <iframe title="1229作業" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiZTdhN2UwOWYtZTc0My00ZGJlLWI4ZGItMWZlMzYzYmEyMjM1IiwidCI6IjI4ZDBmYTc1LWY5ZjktNDAyNC05MzM3LTQ4NWQ0NmU3NTI1NyIsImMiOjEwfQ%3D%3D" frameborder="0" allowFullScreen="true"></iframe>
 
     <div class="footer">
         資料來源：中央氣象署（CWA）開放資料平台<br>
